@@ -1,0 +1,64 @@
+# Synced by .github/workflows/sync-labels.yml (EndBug/label-sync, delete-other-labels: false).
+# Source of truth for applying labels. Rename the area:* labels to match your screens.
+
+# type
+- name: bug
+  description: Something isn't working
+  color: "d73a4a"
+- name: enhancement
+  description: New feature or request
+  color: "a2eeef"
+- name: documentation
+  description: Improvements or additions to documentation
+  color: "0075ca"
+- name: chore
+  description: Maintenance that is not a feature or a fix
+  color: "fef2c0"
+
+# priority
+- name: "priority:high"
+  description: "Do soon: blocks other work (or handoff)"
+  color: "d93f0b"
+- name: "priority:medium"
+  description: "Plan next, no blocker"
+  color: "fbca04"
+- name: "priority:low"
+  description: "Later, needs detail or PO input first"
+  color: "0e8a16"
+
+# area — rename or extend these to match your product's screens/flows
+- name: "area:onboarding"
+  description: "Onboarding flow"
+  color: "1d76db"
+- name: "area:create"
+  description: "Create / edit flow"
+  color: "0e8a16"
+- name: "area:preview"
+  description: "Preview and detail screens"
+  color: "c5def5"
+- name: "area:home"
+  description: "Home and library surfaces"
+  color: "d4c5f9"
+- name: "area:design-system"
+  description: "Tokens, components and patterns in docs/design-system"
+  color: "0075ca"
+- name: "area:ci"
+  description: "GitHub Actions and repo automation"
+  color: "b60205"
+
+# other
+- name: performance
+  description: Speed and resource use
+  color: "0e8a16"
+- name: accessibility
+  description: Barrier affecting people with disabilities
+  color: "f143ab"
+- name: "good first issue"
+  description: Good for newcomers
+  color: "7057ff"
+- name: "help wanted"
+  description: Extra attention is needed
+  color: "008672"
+- name: blocked
+  description: Waiting on something else before work can continue
+  color: "b60205"

@@ -1,0 +1,28 @@
+name: ci
+
+# Docs-only repo (design workspace, screens in Figma): no build step.
+# scripts/ci.sh checks for leaked secrets, broken links and missing rule docs.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run scripts/ci.sh
+        run: |
+          if [ ! -x scripts/ci.sh ]; then
+            echo "::error::scripts/ci.sh is missing or not executable"
+            exit 1
+          fi
+          ./scripts/ci.sh

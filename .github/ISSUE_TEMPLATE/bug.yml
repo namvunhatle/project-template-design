@@ -1,0 +1,48 @@
+name: Screen bug
+description: A screen, component or doc does not match the design system or the agreed flow.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste secrets or anything that identifies a person or device.
+        Report the bug against the current frame; do not propose new screens here.
+  - type: textarea
+    id: description
+    attributes:
+      label: What is wrong
+      description: The symptom, what the frame should show instead, and which rule it breaks (link the section in docs/design-system).
+      validations:
+        required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Where it is
+      placeholder: |
+        1. Figma frame link (section / page / screen)
+        2. What to look at
+      validations:
+        required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Context
+      description: Screen size / system font size, if the bug depends on it.
+      placeholder: "402x874, large font"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or evidence
+      description: Attach a screenshot, or the checklist result that caught it.
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: I removed secrets, personal information and device-identifying details from this report.
+          required: true
