@@ -2,6 +2,10 @@
 
 For design workspaces (PD): screens in Figma, rules in this repo. Nothing builds here, so there is no release workflow and no build step — CI checks the docs. Companion template for code projects: `namvunhatle/project-template`.
 
+**Don't want the terminal?** Paste the prompt in [`SETUP-PROMPT.md`](SETUP-PROMPT.md)
+into Claude Code, Codex, or any coding agent and answer its questions — it does
+steps 1–4 below with you. The manual steps follow for reference.
+
 1. Create a repository from the template:
 
    ```bash
