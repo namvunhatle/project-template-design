@@ -16,4 +16,4 @@ Detail: [`foundations`](docs/design-system/foundations.md) · [`components`](doc
 - **Designer:** foundations → components → pattern → checklist, then comment the change on the screen. New rule? Component in Figma first, then the doc.
 - **Agents:** [`AGENTS.md`](AGENTS.md). Open work: [`HANDOFF.md`](docs/HANDOFF.md) and GitHub issues.
 
-Commits and CI: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+New here? [`docs/GETTING-STARTED.md`](docs/GETTING-STARTED.md) walks through repo setup, issues, branches, commits, PRs, CI and merging. Commits and CI rules: [`CONTRIBUTING.md`](CONTRIBUTING.md).
