@@ -23,7 +23,9 @@ For design workspaces (PD): screens in Figma, rules in this repo. Nothing builds
    (`sync-labels` workflow); issue forms and the PR title check need no setup.
 
 4. Open the first issue and milestone. Use the issue forms; set a `priority:*` label;
-   the PR template links issues with `Closes #`.
+   the PR template links issues with `Closes #`. Walk through
+   [`GETTING-STARTED.md`](GETTING-STARTED.md) once — it explains the whole
+   issue → branch → PR → CI → merge flow for newcomers.
 
 ## Notes
 
