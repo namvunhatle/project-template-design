@@ -4,6 +4,14 @@
 
 ## Use it
 
+**Fastest — let your coding agent do it.** Open Claude Code, Codex, or any
+coding agent, paste in the prompt from
+[`docs/SETUP-PROMPT.md`](docs/SETUP-PROMPT.md), and answer its questions. It
+creates the repo, fills the placeholders with you, runs CI, and opens the first
+issue.
+
+Or by hand:
+
 ```bash
 gh repo create MY-PROJECT --template namvunhatle/project-template-design --public --clone
 cd MY-PROJECT
@@ -15,6 +23,7 @@ Then replace the placeholders (checklist in [`docs/USING-THIS-TEMPLATE.md`](docs
 
 | Path | What |
 |---|---|
+| [`docs/SETUP-PROMPT.md`](docs/SETUP-PROMPT.md) | Copy-paste prompt that sets up a repo from this template via Claude Code / Codex / any coding agent |
 | [`docs/GETTING-STARTED.md`](docs/GETTING-STARTED.md) | Newcomer guide: issue → branch → commit → PR → CI → merge, and what each label means |
 | [`docs/design-system/`](docs/design-system/) | Skeleton rule docs: foundations, components, patterns, checklist |
 | [`docs/DECISIONS.md`](docs/DECISIONS.md) / [`HANDOFF.md`](docs/HANDOFF.md) | Decisions + PO questions; where work stopped |
