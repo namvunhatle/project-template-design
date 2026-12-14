@@ -4,20 +4,37 @@
 
 ## Use it
 
-**Fastest — let your coding agent do it.** Open Claude Code, Codex, or any
-coding agent, paste in the prompt from
-[`docs/SETUP-PROMPT.md`](docs/SETUP-PROMPT.md), and answer its questions. It
-creates the repo, fills the placeholders with you, runs CI, and opens the first
-issue.
+Copy-paste this into Claude Code, Codex, or any coding agent:
 
-Or by hand:
+```text
+Set up a new PD design-workspace repo from the template for me.
 
-```bash
-gh repo create MY-PROJECT --template namvunhatle/project-template-design --public --clone
-cd MY-PROJECT
+Template: https://github.com/namvunhatle/project-template-design
+Follow in that repo: docs/USING-THIS-TEMPLATE.md, then docs/GETTING-STARTED.md.
+
+Ask me first, one at a time, and wait for each answer:
+1. Project name (repo name, lowercase with hyphens) + one-line description.
+2. Figma file link (+ flow section / Components links if I have them).
+3. My GitHub username (for CODEOWNERS).
+4. Which screens/flows should the area:* labels cover? Suggest a starter set.
+5. What is locked by the PO, and what may a session change?
+6. Private or public? Default private.
+
+Then create the repo from the template, clone it, replace every placeholder
+per docs/USING-THIS-TEMPLATE.md (README skeleton, AGENTS.md, docs/design-system/,
+CODEOWNERS, area:* labels, trim scripts/ci.sh required-files), run
+./scripts/ci.sh until green, commit (Conventional Commits), push, and open the
+first Task-form issue with the full remaining progress + priority/area labels.
+Show me the repo and issue URLs, then explain next steps from
+docs/GETTING-STARTED.md in plain words.
+
+Never invent Figma links, screen names, or decisions — leave a TODO and ask.
 ```
 
-Then replace the placeholders (checklist in [`docs/USING-THIS-TEMPLATE.md`](docs/USING-THIS-TEMPLATE.md)), push once, and open the first issue. New to the flow? [`docs/GETTING-STARTED.md`](docs/GETTING-STARTED.md) walks through issues, labels, branches, commits, PRs, CI and merging.
+The agent asks a few questions, creates the repo (private by default), fills
+the placeholders with you, and opens the first issue. Manual path:
+[`docs/USING-THIS-TEMPLATE.md`](docs/USING-THIS-TEMPLATE.md). New to the flow?
+[`docs/GETTING-STARTED.md`](docs/GETTING-STARTED.md).
 
 ## What's inside
 
