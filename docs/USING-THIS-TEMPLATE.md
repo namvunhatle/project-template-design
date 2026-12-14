@@ -9,9 +9,31 @@ For design workspaces (PD): screens in Figma, rules in this repo. Nothing builds
    cd MY-PROJECT
    ```
 
-2. Replace the placeholders:
+2. Replace the placeholders. Start `README.md` from this skeleton (replace
+   `FILE_KEY` / `FILE_NAME` and the rule bullets):
 
-   - `README.md`: project name, Figma links, your core rules.
+   ```markdown
+   # PROJECT_NAME
+
+   One line: what this design workspace covers, and who picks the work up (PO / designer / dev).
+
+   **Figma:** [FILE_NAME](https://www.figma.com/design/FILE_KEY/FILE_NAME) — flow: page `...`, [section](https://www.figma.com/design/FILE_KEY/FILE_NAME?node-id=0-1); components: page `Components`, [node](https://www.figma.com/design/FILE_KEY/FILE_NAME?node-id=0-1).
+
+   ## Rules that matter most
+
+   - (Replace with your 3–5 non-negotiables: type sizes, spacing scale, radius, focal points, components as source of truth.)
+
+   Detail: foundations · components · patterns · checklist · figma-workflow (link the files in docs/design-system/).
+
+   ## Working here
+
+   - **PO:** (how to see the flow, where feedback goes, where decisions live)
+   - **Designer:** foundations → components → pattern → checklist, then comment the change on the screen. New rule? Component in Figma first, then the doc.
+   - **Agents:** AGENTS.md. Open work: HANDOFF.md and GitHub issues.
+
+   New here? docs/GETTING-STARTED.md. Commits and CI rules: CONTRIBUTING.md.
+   ```
+
    - `AGENTS.md`: scope locks, reading list, working rules.
    - `docs/design-system/*.md`: foundations, components, patterns, checklist.
    - `.github/CODEOWNERS`: replace `@OWNER` with your GitHub user or team.
