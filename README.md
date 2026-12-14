@@ -35,4 +35,8 @@ New to the flow? [`docs/GETTING-STARTED.md`](docs/GETTING-STARTED.md) explains e
 
 ## Not included
 
-No build or release pipeline (screens live in Figma), no ruleset bootstrap (branch protection on private repos needs GitHub Pro; `ci.sh` still scans every push/PR). No license chosen — pick one, or keep repos created from this template private.
+No build or release pipeline (screens live in Figma), no ruleset bootstrap (branch protection on private repos needs GitHub Pro; `ci.sh` still scans every push/PR).
+
+## License
+
+MIT. See [LICENSE](LICENSE). Repos created from this template inherit it — change it if your project needs different terms.
